@@ -1,0 +1,25 @@
+{
+  "token": "",
+  "logChannelId": "1438969247861833920",
+  "scammersChannelId": "1436857829330780265",
+  "verifiedRoleId": "1437487771617988638",
+  "minAccountAgeDays": 30,
+  "alertThreshold": 1,
+  "embedColor": "#ff0000",
+  "showDetailedScores": true,
+  "detectorWeights": {
+    "ageWeight": 2,
+    "statusWeight": 1,
+    "activityWeight": 1,
+    "usernameWordsWeight": 1,
+    "usernameSymbolsWeight": 1,
+    "displaynameWordsWeight": 1,
+    "displaynameCapsWeight": 1,
+    "displaynameSymbolsWeight": 1,
+    "flagsWeight": 1,
+    "boosterWeight": 1,
+    "pfpWeight": 1,
+    "bannerWeight": 1,
+    "customWeight": 1
+  }
+}

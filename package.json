@@ -1,0 +1,21 @@
+{
+  "name": "discord-alt-detector-bot",
+  "version": "1.0.0",
+  "description": "Discord bot that detects and alerts for potential alt accounts",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "keywords": [
+    "discord",
+    "bot",
+    "alt-detection",
+    "moderation"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.15.2",
+    "discord-alt-detector": "^1.0.4"
+  }
+}
